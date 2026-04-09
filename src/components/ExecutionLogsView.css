@@ -1,0 +1,29 @@
+.logs-view {
+  border: 1px solid rgba(158, 176, 209, 0.2);
+  border-radius: var(--radius-md);
+  background: rgba(8, 12, 18, 0.8);
+  padding: 12px;
+  min-height: 420px;
+  max-height: 540px;
+  overflow: auto;
+}
+
+.log-line {
+  margin: 0;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #bfd0ec;
+}
+
+.log-line.pass {
+  color: var(--pass);
+}
+
+.log-line.fail {
+  color: var(--fail);
+}
+
+.log-line.info {
+  color: #94c5ff;
+}

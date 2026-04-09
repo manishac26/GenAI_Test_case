@@ -1,0 +1,29 @@
+.gherkin-view {
+  display: grid;
+  gap: 8px;
+}
+
+.gherkin-code {
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(158, 176, 209, 0.2);
+  background: rgba(8, 12, 18, 0.8);
+  margin: 0;
+  padding: 12px;
+  max-height: 560px;
+  overflow: auto;
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+.gherkin-code .kw {
+  color: #7dd3fc;
+  font-weight: 600;
+}
+
+.gherkin-code .str {
+  color: #fcd34d;
+}
+
+.gherkin-code .meta {
+  color: #86efac;
+}

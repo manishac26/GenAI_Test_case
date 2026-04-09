@@ -1,0 +1,56 @@
+.testcases-view {
+  display: grid;
+  gap: 10px;
+}
+
+.scenario-card {
+  border: 1px solid rgba(158, 176, 209, 0.2);
+  border-radius: var(--radius-md);
+  background: rgba(9, 15, 25, 0.7);
+  overflow: hidden;
+}
+
+.scenario-card header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+}
+
+.scenario-toggle {
+  border: none;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 600;
+  text-align: left;
+}
+
+.table-wrap {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+th,
+td {
+  border-top: 1px solid rgba(158, 176, 209, 0.18);
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+}
+
+td {
+  font-size: 0.9rem;
+}
